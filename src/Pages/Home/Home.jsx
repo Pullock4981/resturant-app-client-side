@@ -7,7 +7,7 @@ const Home = () => {
     const [topFoods, setTopFoods] = useState([]);
 
     useEffect(() => {
-        fetch('https://resturent-management-system-server.vercel.app/foods')
+        fetch('https://resturent-server-omega.vercel.app/foods')
             .then(res => res.json())
             .then(data => {
                 const sorted = data

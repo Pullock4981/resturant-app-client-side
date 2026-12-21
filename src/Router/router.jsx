@@ -30,12 +30,12 @@ const router = createBrowserRouter([
             },
             {
                 path: "/allFoods",
-                loader: () => fetch('https://resturent-management-system-server.vercel.app/foods'),
+                loader: () => fetch('https://resturent-server-omega.vercel.app/foods'),
                 Component: AllFoods
             },
             {
                 path: "/foodDetails/:id",
-                loader: ({ params }) => fetch(`https://resturent-management-system-server.vercel.app/foods/${params.id}`),
+                loader: ({ params }) => fetch(`https://resturent-server-omega.vercel.app/foods/${params.id}`),
                 Component: FoodDetails
             },
             {
@@ -54,12 +54,12 @@ const router = createBrowserRouter([
             },
             {
                 path: "/updateFood/:id",
-                loader: ({ params }) => fetch(`https://resturent-management-system-server.vercel.app/foods/${params.id}`),
+                loader: ({ params }) => fetch(`https://resturent-server-omega.vercel.app/foods/${params.id}`),
                 Component: UpdateFood
             },
             {
                 path: "/myOrders",
-                loader: ({ params }) => fetch(`https://resturent-management-system-server.vercel.app/orders/${params.id}`),
+                loader: ({ params }) => fetch(`https://resturent-server-omega.vercel.app/orders/${params.id}`),
                 // Component: MyOrders
                 element: <PrivateRoute><MyOrders></MyOrders></PrivateRoute>
             },
@@ -73,7 +73,7 @@ const router = createBrowserRouter([
             },
             {
                 path: "/purchaseFood/:id",
-                loader: ({ params }) => fetch(`https://resturent-management-system-server.vercel.app/foods/${params.id}`),
+                loader: ({ params }) => fetch(`https://resturent-server-omega.vercel.app/foods/${params.id}`),
                 // Component: PurchaseFood
                 element: <PrivateRoute><PurchaseFood></PurchaseFood></PrivateRoute>
             },

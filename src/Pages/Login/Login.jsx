@@ -49,7 +49,7 @@ const Login = () => {
                     icon: "success",
                     timer: 1500
                 });
-                 addUser("https://resturent-management-system-server.vercel.app/users", { email: result?.user?.email })
+                 addUser("https://resturent-server-omega.vercel.app/users", { email: result?.user?.email })
                 navigate(location?.state || '/');
             })
             .catch(error => {

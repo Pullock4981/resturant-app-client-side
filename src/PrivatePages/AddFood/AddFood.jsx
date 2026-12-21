@@ -42,7 +42,7 @@ const AddFood = () => {
             // ✅ Get Firebase ID token from user
             const token = await user.getIdToken();
 
-            const response = await fetch('https://resturent-management-system-server.vercel.app/foods', {
+            const response = await fetch('https://resturent-server-omega.vercel.app/foods', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

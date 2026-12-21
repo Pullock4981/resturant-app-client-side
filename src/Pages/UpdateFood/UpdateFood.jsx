@@ -35,7 +35,7 @@ const UpdateFood = () => {
     //     };
 
     //     // Send a PUT request to update the food item
-    //     fetch(`https://resturent-management-system-server.vercel.app/foods/${foodItem._id}`, {
+    //     fetch(`https://resturent-server-omega.vercel.app/foods/${foodItem._id}`, {
     //         method: 'PUT',
     //         headers: {
     //             'Content-Type': 'application/json'
@@ -96,7 +96,7 @@ const UpdateFood = () => {
             // Get Firebase token
             const token = await user.getIdToken();
 
-            const response = await fetch(`https://resturent-management-system-server.vercel.app/foods/${foodItem._id}`, {
+            const response = await fetch(`https://resturent-server-omega.vercel.app/foods/${foodItem._id}`, {
                 method: 'PUT',
                 headers: {
                     'Content-Type': 'application/json',

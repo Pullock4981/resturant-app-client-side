@@ -30,7 +30,7 @@ import { purchaseProduct } from "../../service/purchaseFood";
 //         const fetchPurchaseCount = async () => {
 //             try {
 //                 const res = await fetch(
-//                     `https://resturent-management-system-server.vercel.app/orders/count?foodId=${foodDetails._id}`
+//                     `https://resturent-server-omega.vercel.app/orders/count?foodId=${foodDetails._id}`
 //                 );
 //                 const data = await res.json();
 //                 setPurchaseCount(data.count || 0);
@@ -77,7 +77,7 @@ import { purchaseProduct } from "../../service/purchaseFood";
 
 //         try {
 //             setIsSubmitting(true);
-//             const res = await fetch('https://resturent-management-system-server.vercel.app/orders', {
+//             const res = await fetch('https://resturent-server-omega.vercel.app/orders', {
 //                 method: 'POST',
 //                 headers: {
 //                     'Content-Type': 'application/json',
@@ -225,7 +225,7 @@ const PurchaseFood = () => {
     useEffect(() => {
         const fetchPurchaseCount = async () => {
             try {
-                const res = await fetch(`https://resturent-management-system-server.vercel.app/orders/count/${foodDetails._id}`);
+                const res = await fetch(`https://resturent-server-omega.vercel.app/orders/count/${foodDetails._id}`);
                 const data = await res.json();
                 if (res.ok) {
                     setTotalPurchased(data.count || 0);
@@ -253,7 +253,7 @@ const PurchaseFood = () => {
 
     const handlePurchase = async (e) => {
         e.preventDefault();
-        const result = await purchaseProduct(`https://resturent-management-system-server.vercel.app/purchaseFood`, { name: foodDetails?.foodName, email: user?.email, quantity });
+        const result = await purchaseProduct(`https://resturent-server-omega.vercel.app/purchaseFood`, { name: foodDetails?.foodName, email: user?.email, quantity });
         if (result) {
             navigate('/myOrders');
         }
@@ -278,7 +278,7 @@ const PurchaseFood = () => {
 
         // try {
         //     setIsSubmitting(true);
-        //     const res = await fetch('https://resturent-management-system-server.vercel.app/orders', {
+        //     const res = await fetch('https://resturent-server-omega.vercel.app/orders', {
         //         method: 'POST',
         //         headers: {
         //             'Content-Type': 'application/json',

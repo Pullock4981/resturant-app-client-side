@@ -19,7 +19,7 @@ const MyFoods = () => {
         console.log("Fetching foods for:", user.email);
         console.log("User token:", user?.accessToken);
 
-        fetch(`https://resturent-management-system-server.vercel.app/foodsEmail/?email=${user.displayName}`, {
+        fetch(`https://resturent-server-omega.vercel.app/foodsEmail/?email=${user.displayName}`, {
             headers: {
                 authorization: `Bearer ${user?.accessToken}`
             }

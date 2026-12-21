@@ -38,7 +38,7 @@ const Register = () => {
                 // Signed up 
                 console.log(res.user)
                 Swal.fire("Success!", "Signed in!", "success");
-                addUser("https://resturent-management-system-server.vercel.app/users", { email })
+                addUser("https://resturent-server-omega.vercel.app/users", { email })
                 navigate("/");
                 // ...
             })
@@ -56,7 +56,7 @@ const Register = () => {
             .then((result) => {
                 console.log(result.user);
                 Swal.fire("Success!", "Signed in with Google!", "success");
-                addUser("https://resturent-management-system-server.vercel.app/users", { email: result?.user?.email })
+                addUser("https://resturent-server-omega.vercel.app/users", { email: result?.user?.email })
                 navigate("/");
             })
             .catch((error) => {
