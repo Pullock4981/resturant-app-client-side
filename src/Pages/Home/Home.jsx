@@ -11,7 +11,7 @@ const Home = () => {
             .then(res => res.json())
             .then(data => {
                 const sorted = data
-                    .sort((a, b) => (b.purchaseCount || 0) - (a.purchaseCount || 0))
+                    .sort((a, b) => (a.purchaseCount || 0) - (b.purchaseCount || 0))
                     .slice(0, 6);
                 setTopFoods(sorted);
             });
@@ -36,7 +36,7 @@ const Home = () => {
             </section>
             <div className="bg-pink-100 p-10 mt-10 rounded-xl text-center md:mx-16 mx-4">
                 <h3 className="text-2xl font-bold mb-4 text-[#37324C]">Why Choose Us?</h3>
-                <p className="max-w-3xl mx-auto text-black">We offer a curated selection of the best-selling dishes with guaranteed freshness, flavor, and fast delivery. Join thousands of happy customers!</p>
+                <p className="max-w-3xl mx-auto text-white">We offer a curated selection of the best-selling dishes with guaranteed freshness, flavor, and fast delivery. Join thousands of happy customers!</p>
             </div>
             <div className="p-10 mt-10 text-center">
                 <h3 className="text-2xl font-bold mb-4">Tips from Our Chefs</h3>

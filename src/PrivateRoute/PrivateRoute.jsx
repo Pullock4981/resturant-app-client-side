@@ -10,7 +10,7 @@ const PrivateRoute = ({ children }) => {
     if (loading) return <p>Loading...</p>;
 
     if (!user) {
-        return <Navigate state={location?.pathname} to='/logIn' ></Navigate>
+        return <Navigate to='/logIn' ></Navigate>
     }
     return children;
 };

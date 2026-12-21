@@ -19,7 +19,7 @@ const MyFoods = () => {
         console.log("Fetching foods for:", user.email);
         console.log("User token:", user?.accessToken);
 
-        fetch(`https://resturent-management-system-server.vercel.app/foodsEmail/?email=${user.email}`, {
+        fetch(`https://resturent-management-system-server.vercel.app/foodsEmail/?email=${user.displayName}`, {
             headers: {
                 authorization: `Bearer ${user?.accessToken}`
             }
@@ -74,7 +74,7 @@ const MyFoods = () => {
                             <tbody>
                                 {myFoods?.map((food, index) => (
                                     <tr key={food._id}>
-                                        <td>{index + 1}</td>
+                                        <td>{index}</td>
                                         <td>{food.foodName}</td>
                                         <td>{food.category}</td>
                                         <td>{food.quantity}</td>

@@ -22,7 +22,7 @@ import { purchaseProduct } from "../../service/purchaseFood";
 
 //     const isOwnItem = foodDetails.email === user?.email;
 //     const isOutOfStock = foodDetails.quantity === 0;
-//     const exceedsStock = quantity > foodDetails.quantity;
+//     const exceedsStock = quantity >= foodDetails.quantity;
 //     const isDisabled = isOwnItem || isOutOfStock || exceedsStock || isSubmitting;
 
 //     // ✅ Fetch purchase count
@@ -46,7 +46,7 @@ import { purchaseProduct } from "../../service/purchaseFood";
 //         let val = parseInt(e.target.value);
 //         if (isNaN(val) || val < 1) val = 1;
 
-//         if (val > foodDetails.quantity) {
+//         if (val >= foodDetails.quantity) {
 //             setError(`Only ${foodDetails.quantity} items available.`);
 //         } else {
 //             setError("");
@@ -219,7 +219,7 @@ const PurchaseFood = () => {
 
     const isOwnItem = foodDetails.email === user?.email;
     const isOutOfStock = foodDetails.quantity === 0;
-    const exceedsStock = quantity > foodDetails.quantity;
+    const exceedsStock = quantity >= foodDetails.quantity;
     const isDisabled = isOwnItem || isOutOfStock || exceedsStock || isSubmitting;
 
     useEffect(() => {
@@ -242,7 +242,7 @@ const PurchaseFood = () => {
         let val = parseInt(e.target.value);
         if (isNaN(val) || val < 1) val = 1;
 
-        if (val > foodDetails.quantity) {
+        if (val >= foodDetails.quantity) {
             setError(`Only ${foodDetails.quantity} items available.`);
         } else {
             setError("");
@@ -362,6 +362,9 @@ const PurchaseFood = () => {
                         {error && <p className="text-red-500 text-sm mt-1">{error}</p>}
                         <p className="text-sm text-green-700 mt-1">
                             ✅ Total Purchased: {totalPurchased}
+                        </p>
+                        <p className="text-sm font-semibold text-[#8A4771] mt-1">
+                            Total Price: ${Number(foodDetails.price || 0) + quantity}
                         </p>
                     </fieldset>
 

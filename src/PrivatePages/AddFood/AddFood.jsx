@@ -20,7 +20,7 @@ const AddFood = () => {
         // const quantity = form.quantity.value;
         // const price = form.price.value;
         const quantity = parseInt(form.quantity.value); // 👈 convert to number
-        const price = parseFloat(form.price.value);
+        const price = parseInt(form.price.value);
         const foodOrigin = form.foodOrigin.value;
         const description = form.description.value;
         const name = user?.displayName || '';
@@ -63,7 +63,7 @@ const AddFood = () => {
                     // timer: 1500
                 }).then((result) => {
                     if (result.isConfirmed) {
-                        navigate('/myFoods');
+                        navigate('/myFood');
                     }
                 });
             } else {

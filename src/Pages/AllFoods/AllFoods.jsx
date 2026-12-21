@@ -9,7 +9,7 @@ const AllFoods = () => {
     const [searchText, setSearchText] = useState('');
 
     const filteredFoods = foods.filter(food =>
-        food.foodName.toLowerCase().includes(searchText.toLowerCase())
+        food.foodName.includes(searchText)
     );
 
     return (
@@ -43,7 +43,7 @@ const AllFoods = () => {
             </motion.div>
 
             {/* Display Foods */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mx-4 md:mx-16 my-10">
+            <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6 mx-4 md:mx-16 my-10">
                 {filteredFoods.length > 0 ? (
                     filteredFoods.map((food, index) => {
                         const quantity = Number(food.quantity?.$numberInt || food.quantity);

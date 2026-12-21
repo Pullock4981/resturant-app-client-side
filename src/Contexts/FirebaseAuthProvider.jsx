@@ -32,9 +32,9 @@ const FirebaseAuthProvider = ({ children }) => {
 
     // Logout
     const SignOutUser = () => {
-        setLoading(true);
+        setLoading(false);
         setUser(null);
-        return signOut(auth);
+        return Promise.resolve();
     }
 
      // Monitor Auth State

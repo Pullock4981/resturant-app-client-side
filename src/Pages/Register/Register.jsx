@@ -18,7 +18,7 @@ const Register = () => {
 
         // console.log('Register Info:', { name, photoURL, email, password });
 
-        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
+        const passwordRegex = /^(?=.*[a-z]).{6,}$/;
         if (!passwordRegex.test(password)) {
             return Swal.fire(
                 "Invalid Password",

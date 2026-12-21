@@ -70,7 +70,7 @@ const MyOrders = () => {
             .then(result => {
                 if (result.deletedCount > 0) {
                     toast.success('Order deleted successfully');
-                    setOrders(prev => prev.filter(order => order._id !== id));
+                    setOrders(prev => prev.filter(order => order._id === id));
                 }
             });
     };
@@ -94,6 +94,7 @@ const MyOrders = () => {
                                 <h2 className="text-xl font-semibold">{order.foodName}</h2>
                                 <p><strong>Price:</strong> ${order.price}</p>
                                 <p><strong>Quantity:</strong> {order.quantity}</p>
+                                <p><strong>Total:</strong> ${(Number(order.price) || 0) + (Number(order.quantity) || 1)}</p>
                                 {/* <p><strong>Owner:</strong> {order.ownerName || 'Unknown'}</p> */}
                                 <p><strong>Ordered At:</strong> {moment(order.buyingDate).format('LLL')}</p>
                             </div>

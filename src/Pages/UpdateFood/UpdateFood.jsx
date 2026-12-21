@@ -148,7 +148,7 @@ const UpdateFood = () => {
 
                         <fieldset>
                             <label className="label text-base">Food Name</label>
-                            <input type="text" defaultValue={foodItem.foodName} name='foodName' className="input w-full border border-[#8A4771]" placeholder="Enter food name" required />
+                            <input type="text" defaultValue={foodItem.foodName} name='foodName' className="input w-full border border-[#8A4771]" placeholder="Enter food name" readOnly required />
                         </fieldset>
 
                         <fieldset>
